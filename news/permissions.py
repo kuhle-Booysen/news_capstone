@@ -1,10 +1,11 @@
-from rest_framework import permissions
+﻿from rest_framework import permissions
 
 
 class IsJournalist(permissions.BasePermission):
     """Only journalists may create articles/newsletters."""
 
     def has_permission(self, request, view):
+        """Allow access only to authenticated users with the journalist role."""
         return bool(
             request.user
             and request.user.is_authenticated
@@ -17,6 +18,7 @@ class IsEditorOrJournalist(permissions.BasePermission):
     edit/delete their own articles; editors may act on any article."""
 
     def has_permission(self, request, view):
+        """Allow access only to authenticated editors or journalists."""
         return bool(
             request.user
             and request.user.is_authenticated
@@ -24,6 +26,7 @@ class IsEditorOrJournalist(permissions.BasePermission):
         )
 
     def has_object_permission(self, request, view, obj):
+        """Editors may act on any object; journalists only on their own."""
         if request.user.role == 'editor':
             return True
         return getattr(obj, 'author_id', None) == request.user.id
@@ -39,6 +42,7 @@ class ArticleAccessPermission(permissions.BasePermission):
     """
 
     def has_permission(self, request, view):
+        """Require authentication for all requests; restrict article creation to journalists."""
         if not (request.user and request.user.is_authenticated):
             return False
         if request.method == 'POST':
@@ -46,6 +50,7 @@ class ArticleAccessPermission(permissions.BasePermission):
         return True
 
     def has_object_permission(self, request, view, obj):
+        """Allow safe methods to everyone; restrict writes to editors and the article's own journalist author."""
         if request.method in permissions.SAFE_METHODS:
             return True
         if request.user.role == 'editor':
