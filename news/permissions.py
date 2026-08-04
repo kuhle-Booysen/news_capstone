@@ -34,11 +34,12 @@ class IsEditorOrJournalist(permissions.BasePermission):
 
 class ArticleAccessPermission(permissions.BasePermission):
     """
-    Combined object-level permission for the Article viewset:
-    - Readers: read-only (view).
-    - Journalists: full CRUD on their own articles, read-only on others.
-    - Editors: full CRUD (approve/update/delete) on any article, but cannot
-      create articles (creation is restricted to journalists).
+    Combined object-level permission for the Article viewset.
+
+    Readers get read-only access. Journalists get full CRUD on their own
+    articles and read-only access to others. Editors get full CRUD
+    (approve/update/delete) on any article but cannot create new ones,
+    since creation is restricted to journalists.
     """
 
     def has_permission(self, request, view):
@@ -58,3 +59,4 @@ class ArticleAccessPermission(permissions.BasePermission):
         if request.user.role == 'journalist':
             return obj.author_id == request.user.id
         return False
+
