@@ -1,4 +1,4 @@
-import logging
+﻿import logging
 
 import requests
 from django.conf import settings
@@ -38,6 +38,8 @@ ROLE_PERMISSIONS = {
 
 @receiver(post_migrate)
 def create_roles_and_permissions(sender, **kwargs):
+    """After migrating the news app, create/update the Reader, Editor, and
+    Journalist groups and assign each the permissions defined in ROLE_PERMISSIONS."""
     if sender.name != 'news':
         return
 
@@ -72,6 +74,7 @@ ROLE_TO_GROUP = {
 
 @receiver(post_save, sender=get_user_model())
 def assign_user_to_role_group(sender, instance, **kwargs):
+    """Whenever a user is saved, put them in the Django Group matching their current role."""
     group_name = ROLE_TO_GROUP.get(instance.role)
     if not group_name:
         return
@@ -95,6 +98,7 @@ def assign_user_to_role_group(sender, instance, **kwargs):
 
 @receiver(pre_save, sender=Article)
 def capture_previous_approval_state(sender, instance, **kwargs):
+    """Stash the article's previous approved state on the instance before it's saved."""
     if instance.pk:
         try:
             previous = Article.objects.get(pk=instance.pk)
@@ -107,6 +111,7 @@ def capture_previous_approval_state(sender, instance, **kwargs):
 
 @receiver(post_save, sender=Article)
 def notify_on_article_approval(sender, instance, created, **kwargs):
+    """When an article transitions from not-approved to approved, email subscribers and post to X."""
     was_approved = getattr(instance, '_was_approved', False)
     if instance.approved and not was_approved:
         notify_subscribers_by_email(instance)
@@ -114,6 +119,7 @@ def notify_on_article_approval(sender, instance, created, **kwargs):
 
 
 def _get_subscribers(article):
+    """Return the distinct set of readers subscribed to this article's publisher or author."""
     User = get_user_model()
     query = User.objects.filter(role='reader')
     if article.publisher_id:
@@ -124,6 +130,7 @@ def _get_subscribers(article):
 
 
 def notify_subscribers_by_email(article):
+    """Email all subscribers of the article with its title, author, and content."""
     subscribers = _get_subscribers(article)
     recipient_list = [u.email for u in subscribers if u.email]
     if not recipient_list:
@@ -132,7 +139,7 @@ def notify_subscribers_by_email(article):
         send_mail(
             subject=f'New article published: {article.title}',
             message=(
-                f'{article.title}\n\nby {article.author}\n\n{article.content}'
+                f'{article.title}\nby {article.author}\n\n{article.content}'
             ),
             from_email=settings.DEFAULT_FROM_EMAIL,
             recipient_list=recipient_list,
@@ -143,6 +150,7 @@ def notify_subscribers_by_email(article):
 
 
 def post_to_x(article):
+    """Post a notification about the newly approved article to X (Twitter), if configured."""
     if not settings.X_POST_ENABLED:
         logger.info('X_POST_ENABLED is False; skipping post for article %s', article.pk)
         return
