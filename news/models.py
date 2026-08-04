@@ -1,4 +1,4 @@
-from django.contrib.auth.models import AbstractUser
+﻿from django.contrib.auth.models import AbstractUser
 from django.core.exceptions import ValidationError
 from django.db import models
 
@@ -39,16 +39,20 @@ class CustomUser(AbstractUser):
             self.subscriptions_journalists.clear()
 
     def save(self, *args, **kwargs):
+        """Save the user, clearing role-specific fields after an update."""
         creating = self.pk is None
         super().save(*args, **kwargs)
         if not creating:
             self.clear_role_specific_fields()
 
     def __str__(self):
+        """Return the username with its display role, e.g. 'jdoe (Journalist)'."""
         return f'{self.username} ({self.get_role_display()})'
 
 
 class Publisher(models.Model):
+    """A publication that groups editors, journalists, and articles."""
+
     name = models.CharField(max_length=255, unique=True)
     description = models.TextField(blank=True)
     editors = models.ManyToManyField(
@@ -59,10 +63,16 @@ class Publisher(models.Model):
     )
 
     def __str__(self):
+        """Return the publisher's name."""
         return self.name
 
 
 class Article(models.Model):
+    """
+    A news article authored by a journalist, optionally linked to a
+    publisher, and subject to an editor approval/rejection workflow.
+    """
+
     title = models.CharField(max_length=255)
     content = models.TextField()
     author = models.ForeignKey(
@@ -87,13 +97,17 @@ class Article(models.Model):
         ordering = ['-created_at']
 
     def clean(self):
+        """Validate that only journalists can be set as the article's author."""
         if self.author_id and self.author.role != CustomUser.Role.JOURNALIST:
             raise ValidationError('Only users with the Journalist role can author articles.')
 
     def save(self, *args, **kwargs):
-        # approved and rejected are mutually exclusive: whichever one is set
-        # True wins and clears the other, so this holds no matter whether the
-        # flag was flipped from the web views, the admin, or the API.
+        """
+        Save the article, enforcing that approved and rejected are mutually
+        exclusive: whichever one is set True wins and clears the other, so
+        this holds no matter whether the flag was flipped from the web
+        views, the admin, or the API.
+        """
         if self.approved:
             self.rejected = False
         elif self.rejected:
@@ -102,6 +116,7 @@ class Article(models.Model):
 
     @property
     def status(self):
+        """Return 'approved', 'rejected', or 'pending' based on the article's flags."""
         if self.approved:
             return 'approved'
         if self.rejected:
@@ -109,10 +124,13 @@ class Article(models.Model):
         return 'pending'
 
     def __str__(self):
+        """Return the article's title."""
         return self.title
 
 
 class Newsletter(models.Model):
+    """A collection of articles curated by a journalist and sent to subscribers."""
+
     title = models.CharField(max_length=255)
     description = models.TextField(blank=True)
     created_at = models.DateTimeField(auto_now_add=True)
@@ -128,4 +146,5 @@ class Newsletter(models.Model):
         ordering = ['-created_at']
 
     def __str__(self):
+        """Return the newsletter's title."""
         return self.title
