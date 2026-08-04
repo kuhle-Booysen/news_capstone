@@ -1,0 +1,22 @@
+{% extends "news/base.html" %}
+{% block title %}Newsletters{% endblock %}
+{% block content %}
+<h1>Newsletters</h1>
+{% if user.role == 'journalist' %}
+    <a class="btn btn-primary mb-3" href="{% url 'news:newsletter_create' %}">New newsletter</a>
+{% endif %}
+{% for newsletter in newsletters %}
+    <div class="card mb-3">
+        <div class="card-body">
+            <h5 class="card-title">{{ newsletter.title }}</h5>
+            <h6 class="card-subtitle mb-2 text-muted">by {{ newsletter.author }}</h6>
+            <p class="card-text">{{ newsletter.description }}</p>
+            <p><strong>Articles:</strong>
+                {% for a in newsletter.articles.all %}{{ a.title }}{% if not forloop.last %}, {% endif %}{% endfor %}
+            </p>
+        </div>
+    </div>
+{% empty %}
+    <p>No newsletters yet.</p>
+{% endfor %}
+{% endblock %}

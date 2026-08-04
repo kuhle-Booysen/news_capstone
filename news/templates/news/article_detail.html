@@ -1,0 +1,23 @@
+{% extends "news/base.html" %}
+{% block title %}{{ article.title }}{% endblock %}
+{% block content %}
+<h1>{{ article.title }}</h1>
+<p class="text-muted">
+    by {{ article.author }}{% if article.publisher %} for {{ article.publisher }}{% endif %}
+    &middot; {{ article.created_at|date:"d M Y" }}
+    {% if article.status == 'rejected' %}
+        <span class="badge bg-danger">Rejected</span>
+    {% elif article.status == 'pending' %}
+        <span class="badge bg-warning text-dark">Pending approval</span>
+    {% endif %}
+</p>
+<p>{{ article.content|linebreaks }}</p>
+
+{% if user.is_authenticated %}
+    {% if user.role == 'editor' or user == article.author %}
+        <a class="btn btn-secondary" href="{% url 'news:article_edit' article.pk %}">Edit</a>
+        <a class="btn btn-danger" href="{% url 'news:article_delete' article.pk %}">Delete</a>
+    {% endif %}
+{% endif %}
+<a class="btn btn-outline-primary" href="{% url 'news:article_list' %}">Back to articles</a>
+{% endblock %}

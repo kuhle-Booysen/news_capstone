@@ -1,0 +1,10 @@
+{% extends "news/base.html" %}
+{% block title %}Subscriptions{% endblock %}
+{% block content %}
+<h1>Manage subscriptions</h1>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button class="btn btn-primary" type="submit">Save</button>
+</form>
+{% endblock %}
