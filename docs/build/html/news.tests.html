@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+
+<html lang="en" data-content_root="./">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>news.tests package &#8212; News Capstone 1.0 documentation</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=5ecbeea2" />
+    <link rel="stylesheet" type="text/css" href="_static/basic.css?v=b08954a9" />
+    <link rel="stylesheet" type="text/css" href="_static/alabaster.css?v=27fed22d" />
+    <script src="_static/documentation_options.js?v=f2a433a1"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="prev" title="news.migrations package" href="news.migrations.html" />
+   
+  <link rel="stylesheet" href="_static/custom.css" type="text/css" />
+  
+
+  
+  
+
+  </head><body>
+  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          
+
+          <div class="body" role="main">
+            
+  <section id="news-tests-package">
+<h1>news.tests package<a class="headerlink" href="#news-tests-package" title="Link to this heading">¶</a></h1>
+<section id="submodules">
+<h2>Submodules<a class="headerlink" href="#submodules" title="Link to this heading">¶</a></h2>
+</section>
+<section id="module-news.tests.test_api">
+<span id="news-tests-test-api-module"></span><h2>news.tests.test_api module<a class="headerlink" href="#module-news.tests.test_api" title="Link to this heading">¶</a></h2>
+<dl class="py class">
+<dt class="sig sig-object py" id="news.tests.test_api.ArticleAPITestCase">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">news.tests.test_api.</span></span><span class="sig-name descname"><span class="pre">ArticleAPITestCase</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">methodName</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'runTest'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#ArticleAPITestCase"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.ArticleAPITestCase" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">APITestCase</span></code></p>
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_api.ArticleAPITestCase.auth">
+<span class="sig-name descname"><span class="pre">auth</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">user</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#ArticleAPITestCase.auth"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.ArticleAPITestCase.auth" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_api.ArticleAPITestCase.setUp">
+<span class="sig-name descname"><span class="pre">setUp</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#ArticleAPITestCase.setUp"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.ArticleAPITestCase.setUp" title="Link to this definition">¶</a></dt>
+<dd><p>Hook method for setting up the test fixture before exercising it.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_api.ArticleAPITestCase.test_editor_can_delete_article">
+<span class="sig-name descname"><span class="pre">test_editor_can_delete_article</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#ArticleAPITestCase.test_editor_can_delete_article"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.ArticleAPITestCase.test_editor_can_delete_article" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_api.ArticleAPITestCase.test_editor_can_update_any_article">
+<span class="sig-name descname"><span class="pre">test_editor_can_update_any_article</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#ArticleAPITestCase.test_editor_can_update_any_article"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.ArticleAPITestCase.test_editor_can_update_any_article" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_api.ArticleAPITestCase.test_journalist_can_create_article">
+<span class="sig-name descname"><span class="pre">test_journalist_can_create_article</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#ArticleAPITestCase.test_journalist_can_create_article"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.ArticleAPITestCase.test_journalist_can_create_article" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_api.ArticleAPITestCase.test_journalist_can_edit_own_article">
+<span class="sig-name descname"><span class="pre">test_journalist_can_edit_own_article</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#ArticleAPITestCase.test_journalist_can_edit_own_article"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.ArticleAPITestCase.test_journalist_can_edit_own_article" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_api.ArticleAPITestCase.test_journalist_cannot_edit_others_approved_article">
+<span class="sig-name descname"><span class="pre">test_journalist_cannot_edit_others_approved_article</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#ArticleAPITestCase.test_journalist_cannot_edit_others_approved_article"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.ArticleAPITestCase.test_journalist_cannot_edit_others_approved_article" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_api.ArticleAPITestCase.test_journalist_cannot_edit_others_unapproved_article">
+<span class="sig-name descname"><span class="pre">test_journalist_cannot_edit_others_unapproved_article</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#ArticleAPITestCase.test_journalist_cannot_edit_others_unapproved_article"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.ArticleAPITestCase.test_journalist_cannot_edit_others_unapproved_article" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_api.ArticleAPITestCase.test_journalist_cannot_self_approve">
+<span class="sig-name descname"><span class="pre">test_journalist_cannot_self_approve</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#ArticleAPITestCase.test_journalist_cannot_self_approve"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.ArticleAPITestCase.test_journalist_cannot_self_approve" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_api.ArticleAPITestCase.test_reader_can_list_approved_articles">
+<span class="sig-name descname"><span class="pre">test_reader_can_list_approved_articles</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#ArticleAPITestCase.test_reader_can_list_approved_articles"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.ArticleAPITestCase.test_reader_can_list_approved_articles" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_api.ArticleAPITestCase.test_reader_cannot_create_article">
+<span class="sig-name descname"><span class="pre">test_reader_cannot_create_article</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#ArticleAPITestCase.test_reader_cannot_create_article"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.ArticleAPITestCase.test_reader_cannot_create_article" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_api.ArticleAPITestCase.test_reader_cannot_delete_article">
+<span class="sig-name descname"><span class="pre">test_reader_cannot_delete_article</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#ArticleAPITestCase.test_reader_cannot_delete_article"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.ArticleAPITestCase.test_reader_cannot_delete_article" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_api.ArticleAPITestCase.test_reader_subscribed_endpoint_filters_by_subscription">
+<span class="sig-name descname"><span class="pre">test_reader_subscribed_endpoint_filters_by_subscription</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#ArticleAPITestCase.test_reader_subscribed_endpoint_filters_by_subscription"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.ArticleAPITestCase.test_reader_subscribed_endpoint_filters_by_subscription" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_api.ArticleAPITestCase.test_retrieve_single_article">
+<span class="sig-name descname"><span class="pre">test_retrieve_single_article</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#ArticleAPITestCase.test_retrieve_single_article"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.ArticleAPITestCase.test_retrieve_single_article" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_api.ArticleAPITestCase.test_unauthenticated_request_rejected">
+<span class="sig-name descname"><span class="pre">test_unauthenticated_request_rejected</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#ArticleAPITestCase.test_unauthenticated_request_rejected"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.ArticleAPITestCase.test_unauthenticated_request_rejected" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="news.tests.test_api.TokenAuthTests">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">news.tests.test_api.</span></span><span class="sig-name descname"><span class="pre">TokenAuthTests</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">methodName</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'runTest'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#TokenAuthTests"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.TokenAuthTests" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">APITestCase</span></code></p>
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_api.TokenAuthTests.setUp">
+<span class="sig-name descname"><span class="pre">setUp</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#TokenAuthTests.setUp"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.TokenAuthTests.setUp" title="Link to this definition">¶</a></dt>
+<dd><p>Hook method for setting up the test fixture before exercising it.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_api.TokenAuthTests.test_obtain_token_with_invalid_credentials_fails">
+<span class="sig-name descname"><span class="pre">test_obtain_token_with_invalid_credentials_fails</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#TokenAuthTests.test_obtain_token_with_invalid_credentials_fails"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.TokenAuthTests.test_obtain_token_with_invalid_credentials_fails" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_api.TokenAuthTests.test_obtain_token_with_valid_credentials">
+<span class="sig-name descname"><span class="pre">test_obtain_token_with_valid_credentials</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_api.html#TokenAuthTests.test_obtain_token_with_valid_credentials"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_api.TokenAuthTests.test_obtain_token_with_valid_credentials" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+</section>
+<section id="module-news.tests.test_models_and_signals">
+<span id="news-tests-test-models-and-signals-module"></span><h2>news.tests.test_models_and_signals module<a class="headerlink" href="#module-news.tests.test_models_and_signals" title="Link to this heading">¶</a></h2>
+<dl class="py class">
+<dt class="sig sig-object py" id="news.tests.test_models_and_signals.ArticleApprovalSignalTests">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">news.tests.test_models_and_signals.</span></span><span class="sig-name descname"><span class="pre">ArticleApprovalSignalTests</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">methodName</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'runTest'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_models_and_signals.html#ArticleApprovalSignalTests"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_models_and_signals.ArticleApprovalSignalTests" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">TestCase</span></code></p>
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_models_and_signals.ArticleApprovalSignalTests.setUp">
+<span class="sig-name descname"><span class="pre">setUp</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_models_and_signals.html#ArticleApprovalSignalTests.setUp"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_models_and_signals.ArticleApprovalSignalTests.setUp" title="Link to this definition">¶</a></dt>
+<dd><p>Hook method for setting up the test fixture before exercising it.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_models_and_signals.ArticleApprovalSignalTests.test_email_sent_exactly_once_on_approval">
+<span class="sig-name descname"><span class="pre">test_email_sent_exactly_once_on_approval</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_models_and_signals.html#ArticleApprovalSignalTests.test_email_sent_exactly_once_on_approval"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_models_and_signals.ArticleApprovalSignalTests.test_email_sent_exactly_once_on_approval" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_models_and_signals.ArticleApprovalSignalTests.test_no_email_sent_on_creation">
+<span class="sig-name descname"><span class="pre">test_no_email_sent_on_creation</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_models_and_signals.html#ArticleApprovalSignalTests.test_no_email_sent_on_creation"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_models_and_signals.ArticleApprovalSignalTests.test_no_email_sent_on_creation" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_models_and_signals.ArticleApprovalSignalTests.test_publisher_subscribers_notified">
+<span class="sig-name descname"><span class="pre">test_publisher_subscribers_notified</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_models_and_signals.html#ArticleApprovalSignalTests.test_publisher_subscribers_notified"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_models_and_signals.ArticleApprovalSignalTests.test_publisher_subscribers_notified" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_models_and_signals.ArticleApprovalSignalTests.test_x_post_called_when_enabled">
+<span class="sig-name descname"><span class="pre">test_x_post_called_when_enabled</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mock_post</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_models_and_signals.html#ArticleApprovalSignalTests.test_x_post_called_when_enabled"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_models_and_signals.ArticleApprovalSignalTests.test_x_post_called_when_enabled" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_models_and_signals.ArticleApprovalSignalTests.test_x_post_not_called_when_disabled">
+<span class="sig-name descname"><span class="pre">test_x_post_not_called_when_disabled</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mock_post</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_models_and_signals.html#ArticleApprovalSignalTests.test_x_post_not_called_when_disabled"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_models_and_signals.ArticleApprovalSignalTests.test_x_post_not_called_when_disabled" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="news.tests.test_models_and_signals.ArticleStatusTests">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">news.tests.test_models_and_signals.</span></span><span class="sig-name descname"><span class="pre">ArticleStatusTests</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">methodName</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'runTest'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_models_and_signals.html#ArticleStatusTests"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_models_and_signals.ArticleStatusTests" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">TestCase</span></code></p>
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_models_and_signals.ArticleStatusTests.setUp">
+<span class="sig-name descname"><span class="pre">setUp</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_models_and_signals.html#ArticleStatusTests.setUp"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_models_and_signals.ArticleStatusTests.setUp" title="Link to this definition">¶</a></dt>
+<dd><p>Hook method for setting up the test fixture before exercising it.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_models_and_signals.ArticleStatusTests.test_approving_a_rejected_article_clears_rejected">
+<span class="sig-name descname"><span class="pre">test_approving_a_rejected_article_clears_rejected</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_models_and_signals.html#ArticleStatusTests.test_approving_a_rejected_article_clears_rejected"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_models_and_signals.ArticleStatusTests.test_approving_a_rejected_article_clears_rejected" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_models_and_signals.ArticleStatusTests.test_default_status_is_pending">
+<span class="sig-name descname"><span class="pre">test_default_status_is_pending</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_models_and_signals.html#ArticleStatusTests.test_default_status_is_pending"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_models_and_signals.ArticleStatusTests.test_default_status_is_pending" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_models_and_signals.ArticleStatusTests.test_rejecting_sets_status_and_clears_approved">
+<span class="sig-name descname"><span class="pre">test_rejecting_sets_status_and_clears_approved</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_models_and_signals.html#ArticleStatusTests.test_rejecting_sets_status_and_clears_approved"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_models_and_signals.ArticleStatusTests.test_rejecting_sets_status_and_clears_approved" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="news.tests.test_models_and_signals.RoleGroupTests">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">news.tests.test_models_and_signals.</span></span><span class="sig-name descname"><span class="pre">RoleGroupTests</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">methodName</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'runTest'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_models_and_signals.html#RoleGroupTests"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_models_and_signals.RoleGroupTests" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">TestCase</span></code></p>
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_models_and_signals.RoleGroupTests.test_editor_permissions">
+<span class="sig-name descname"><span class="pre">test_editor_permissions</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_models_and_signals.html#RoleGroupTests.test_editor_permissions"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_models_and_signals.RoleGroupTests.test_editor_permissions" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_models_and_signals.RoleGroupTests.test_role_switch_clears_reader_fields">
+<span class="sig-name descname"><span class="pre">test_role_switch_clears_reader_fields</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_models_and_signals.html#RoleGroupTests.test_role_switch_clears_reader_fields"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_models_and_signals.RoleGroupTests.test_role_switch_clears_reader_fields" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_models_and_signals.RoleGroupTests.test_user_assigned_to_group_matching_role">
+<span class="sig-name descname"><span class="pre">test_user_assigned_to_group_matching_role</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_models_and_signals.html#RoleGroupTests.test_user_assigned_to_group_matching_role"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_models_and_signals.RoleGroupTests.test_user_assigned_to_group_matching_role" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+</section>
+<section id="module-news.tests.test_views">
+<span id="news-tests-test-views-module"></span><h2>news.tests.test_views module<a class="headerlink" href="#module-news.tests.test_views" title="Link to this heading">¶</a></h2>
+<dl class="py class">
+<dt class="sig sig-object py" id="news.tests.test_views.MyArticlesDashboardTests">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">news.tests.test_views.</span></span><span class="sig-name descname"><span class="pre">MyArticlesDashboardTests</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">methodName</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'runTest'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_views.html#MyArticlesDashboardTests"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_views.MyArticlesDashboardTests" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">TestCase</span></code></p>
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_views.MyArticlesDashboardTests.setUp">
+<span class="sig-name descname"><span class="pre">setUp</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_views.html#MyArticlesDashboardTests.setUp"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_views.MyArticlesDashboardTests.setUp" title="Link to this definition">¶</a></dt>
+<dd><p>Hook method for setting up the test fixture before exercising it.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_views.MyArticlesDashboardTests.test_journalist_sees_only_their_own_articles">
+<span class="sig-name descname"><span class="pre">test_journalist_sees_only_their_own_articles</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_views.html#MyArticlesDashboardTests.test_journalist_sees_only_their_own_articles"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_views.MyArticlesDashboardTests.test_journalist_sees_only_their_own_articles" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_views.MyArticlesDashboardTests.test_journalist_sees_pending_status_badge">
+<span class="sig-name descname"><span class="pre">test_journalist_sees_pending_status_badge</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_views.html#MyArticlesDashboardTests.test_journalist_sees_pending_status_badge"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_views.MyArticlesDashboardTests.test_journalist_sees_pending_status_badge" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_views.MyArticlesDashboardTests.test_non_journalist_redirected_from_my_articles">
+<span class="sig-name descname"><span class="pre">test_non_journalist_redirected_from_my_articles</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_views.html#MyArticlesDashboardTests.test_non_journalist_redirected_from_my_articles"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_views.MyArticlesDashboardTests.test_non_journalist_redirected_from_my_articles" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="news.tests.test_views.ReviewQueueRejectTests">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">news.tests.test_views.</span></span><span class="sig-name descname"><span class="pre">ReviewQueueRejectTests</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">methodName</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'runTest'</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_views.html#ReviewQueueRejectTests"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_views.ReviewQueueRejectTests" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">TestCase</span></code></p>
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_views.ReviewQueueRejectTests.setUp">
+<span class="sig-name descname"><span class="pre">setUp</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_views.html#ReviewQueueRejectTests.setUp"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_views.ReviewQueueRejectTests.setUp" title="Link to this definition">¶</a></dt>
+<dd><p>Hook method for setting up the test fixture before exercising it.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_views.ReviewQueueRejectTests.test_editor_can_reject_article">
+<span class="sig-name descname"><span class="pre">test_editor_can_reject_article</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_views.html#ReviewQueueRejectTests.test_editor_can_reject_article"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_views.ReviewQueueRejectTests.test_editor_can_reject_article" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_views.ReviewQueueRejectTests.test_non_editor_cannot_reject_article">
+<span class="sig-name descname"><span class="pre">test_non_editor_cannot_reject_article</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_views.html#ReviewQueueRejectTests.test_non_editor_cannot_reject_article"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_views.ReviewQueueRejectTests.test_non_editor_cannot_reject_article" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_views.ReviewQueueRejectTests.test_reader_cannot_reject_article">
+<span class="sig-name descname"><span class="pre">test_reader_cannot_reject_article</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_views.html#ReviewQueueRejectTests.test_reader_cannot_reject_article"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_views.ReviewQueueRejectTests.test_reader_cannot_reject_article" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="news.tests.test_views.ReviewQueueRejectTests.test_rejected_article_leaves_review_queue">
+<span class="sig-name descname"><span class="pre">test_rejected_article_leaves_review_queue</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="_modules/news/tests/test_views.html#ReviewQueueRejectTests.test_rejected_article_leaves_review_queue"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#news.tests.test_views.ReviewQueueRejectTests.test_rejected_article_leaves_review_queue" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+</section>
+<section id="module-news.tests">
+<span id="module-contents"></span><h2>Module contents<a class="headerlink" href="#module-news.tests" title="Link to this heading">¶</a></h2>
+</section>
+</section>
+
+
+          </div>
+          
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="Main">
+        <div class="sphinxsidebarwrapper">
+<h1 class="logo"><a href="index.html">News Capstone</a></h1>
+
+
+
+
+
+
+
+
+
+<search id="searchbox" style="display: none" role="search">
+    <div class="searchformwrapper">
+    <form class="search" action="search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Search"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</search>
+<script>document.getElementById('searchbox').style.display = "block"</script><h3>Navigation</h3>
+<p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="reference internal" href="modules.html">news</a><ul class="current">
+<li class="toctree-l2 current"><a class="reference internal" href="news.html">news package</a></li>
+</ul>
+</li>
+</ul>
+
+<div class="relations">
+<h3>Related Topics</h3>
+<ul>
+  <li><a href="index.html">Documentation overview</a><ul>
+  <li><a href="modules.html">news</a><ul>
+  <li><a href="news.html">news package</a><ul>
+      <li>Previous: <a href="news.migrations.html" title="previous chapter">news.migrations package</a></li>
+  </ul></li>
+  </ul></li>
+  </ul></li>
+</ul>
+</div>
+
+
+
+
+
+
+
+
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="footer">
+      &#169;2026, Kuhle.
+      
+      |
+      Powered by <a href="https://www.sphinx-doc.org/">Sphinx 9.1.0</a>
+      &amp; <a href="https://alabaster.readthedocs.io">Alabaster 1.0.0</a>
+      
+      |
+      <a href="_sources/news.tests.rst.txt"
+          rel="nofollow">Page source</a>
+    </div>
+
+    
+
+    
+  </body>
+</html>
