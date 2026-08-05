@@ -46,7 +46,22 @@ python manage.py runserver
 
 Visiting `/admin/` lets you manage users, publishers, articles, and
 newsletters directly.
+## 1a. Setup (Docker alternative)
 
+Instead of a local venv + MariaDB, you can run the app in Docker (uses SQLite):
+
+```bash
+docker build -t news_capstone .
+docker run -p 8000:8000 news_capstone
+```
+
+In a separate terminal, create a superuser:
+
+```bash
+docker exec -it $(docker ps -q -f ancestor=news_capstone) python manage.py createsuperuser
+```
+
+Then visit `http://localhost:8000` (or your forwarded Codespaces URL).
 ## 2. Roles & groups
 
 Three groups — **Reader**, **Editor**, **Journalist** — are created
