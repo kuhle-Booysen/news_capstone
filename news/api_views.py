@@ -1,4 +1,4 @@
-from django.contrib.auth import get_user_model
+﻿from django.contrib.auth import get_user_model
 from django.db.models import Q
 from rest_framework import permissions, viewsets
 from rest_framework.decorators import action
@@ -15,14 +15,16 @@ User = get_user_model()
 
 class ArticleViewSet(viewsets.ModelViewSet):
     """
-    GET    /api/articles/             -> all approved articles
-    GET    /api/articles/subscribed/  -> approved articles from publishers/
-                                          journalists the requesting reader
-                                          is subscribed to
-    GET    /api/articles/<id>/        -> a single article
-    POST   /api/articles/             -> create (journalists only)
-    PUT    /api/articles/<id>/        -> update (editors/journalists)
-    DELETE /api/articles/<id>/        -> delete (editors/journalists)
+    Article API endpoints::
+
+        GET    /api/articles/              -> all approved articles
+        GET    /api/articles/subscribed/   -> approved articles from publishers/
+                                               journalists the requesting reader
+                                               is subscribed to
+        GET    /api/articles/<id>/         -> a single article
+        POST   /api/articles/              -> create (journalists only)
+        PUT    /api/articles/<id>/         -> update (editors/journalists)
+        DELETE /api/articles/<id>/         -> delete (editors/journalists)
     """
 
     serializer_class = ArticleSerializer
@@ -89,3 +91,4 @@ class UserViewSet(viewsets.ReadOnlyModelViewSet):
     def me(self, request):
         serializer = self.get_serializer(request.user)
         return Response(serializer.data)
+
